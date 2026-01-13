@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@theme {
+    --font-poppins: "Poppins", sans-serif;
+
+    --text-hero: 70px;
+    --line-hero: 81px;
+    
+    --color-white-50: #FFFFFF;
+    --color-primary: #FF6600;
+;
+    --color-text-color: #0B1B35;
+    --font-abel: "Abel", sans-serif;
+}
+
+

@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./output.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-white-50">
+    <header class="top-0 z-50 bg-white relative">
+      <div class="max-w-7xl mx-auto px-4">
+        <div class="flex justify-between items-center h-16">
+          <div class="font-bold shrink-0">
+            <img
+              src="../assets/logo.png.png"
+              class="w-[180px] md:w-[230px] h-auto"
+              alt="Logo"
+            />
+          </div>
+    
+          <nav class="hidden md:flex space-x-8 font-normal text-gray-700">
+            <a href="#" class="text-gray-800 hover:text-gray-950 hover:font-medium">Home</a>
+            <a href="#" class="text-gray-800 hover:text-gray-950 hover:font-medium">About</a>
+            <a href="#" class="text-gray-800 hover:text-gray-950 hover:font-medium">Services</a>
+            <a href="#" class="text-gray-800 hover:text-gray-950 hover:font-medium">Contact</a>
+          </nav>
+    
+          <div class="hidden md:block">
+            <button class="px-4 py-2 text-gray-950 transition cursor-pointer">Login</button>
+            <button class="bg-primary text-white px-6 py-2 rounded-lg cursor-pointer transition">Sign Up</button>
+          </div>
+    
+          <div class="md:hidden flex items-center">
+            <button id="mobile-menu-button" class="text-gray-800 focus:outline-none p-2">
+              <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div id="mobile-menu" class="hidden md:hidden absolute top-16 left-0 w-full bg-white border-b border-gray-100 shadow-lg z-50">
+        <nav class="flex flex-col p-4 space-y-4 font-normal text-gray-700">
+          <a href="#" class="block px-2 py-2 text-gray-800 hover:bg-gray-50 rounded">Home</a>
+          <a href="#" class="block px-2 py-2 text-gray-800 hover:bg-gray-50 rounded">About</a>
+          <a href="#" class="block px-2 py-2 text-gray-800 hover:bg-gray-50 rounded">Services</a>
+          <a href="#" class="block px-2 py-2 text-gray-800 hover:bg-gray-50 rounded">Contact</a>
+          <div class="pt-4 border-t border-gray-100 flex flex-col gap-3">
+            <button class="w-full text-center py-3 text-gray-950 font-medium">Login</button>
+            <button class="w-full bg-primary text-white py-3 rounded-lg font-medium">Sign Up</button>
+          </div>
+        </nav>
+      </div>
+    </header>
+    <main class="overflow-x-hidden">
+      <section
+        class="max-w-7xl mx-auto px-6 py-12 md:py-24 flex flex-col md:flex-row items-center justify-between gap-12"
+      >
+        <div class="md:w-1/2 space-y-8 z-10">
+          <h1
+            class="font-poppins text-5xl md:text-7xl font-black leading-[1.1] text-slate-900"
+          >
+            We boost <br />
+            growth for your <br />
+            <span class="text-slate-900">statup business</span>
+          </h1>
+
+          <p class="text-lg md:text-xl text-gray-600 max-w-lg leading-relaxed">
+            Our goal is top at the heart of creativity services industry as a
+            digital creator. In has a after comment.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-6 md:gap-10">
+            <button
+              class="bg-primary text-white px-6 py-2 rounded-xl font-bold text-lg transition-all shadow-lg shadow-orange-200 cursor-pointer"
+            >
+              Get Started
+            </button>
+
+            <button
+              class="flex items-center gap-4 font-bold text-gray-800 hover:text-black group cursor-pointer"
+            >
+              <div
+                class="w-12 h-12 flex items-center justify-center rounded-full bg-white shadow-md"
+              >
+                <img
+                  src="../assets/Learn More icon.png"
+                  class="w-full h-full object-contain"
+                  alt="Play"
+                />
+              </div>
+              <span class="text-md font-normal">Learn More</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="md:w-1/2 relative">
+          <div
+            class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[90%] h-[90%] -z-10"
+          ></div>
+
+          <div class="relative inline-block">
+            <img
+              src="../assets/Group 27.png"
+              class="w-full h-full relative z-10"
+              alt="Hero Image"
+            />
+
+            <div
+              class="absolute top-10 -left-10 md:-left-0.5 bg-white p-2 rounded-xl shadow-2xl flex items-center gap-4"
+            >
+              <div class="p-3 rounded-xl">
+                <img src="../assets/Vector.png" class="w-6 h-6" alt="Chart" />
+              </div>
+              <div>
+                <p class="text-sm text-gray-900 leading-none">
+                  100% Business Growth
+                </p>
+                <p class="text-[10px] text-gray-500 font-bold">
+                  ⭐ 4.9 <span class="font-normal">(1520 Reviews)</span>
+                </p>
+              </div>
+            </div>
+
+            <div
+              class="absolute bottom-55 -left-20 md:-left-30 bg-white px-12 py-6 rounded-xl shadow-2xl"
+            >
+              <p class="text-sm text-gray-900">1,000,000 Happy Clients</p>
+              <p class="text-[10px] text-gray-500 mt-1 font-bold">
+                ⭐ 4.9 <span class="font-normal">(15k Reviews)</span>
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="max-w-7xl mx-auto px-6 py-20">
+        <div class="text-center mb-6 pb-10">
+          <h4
+            class="text-[#8A898E] font-abel tracking-widest uppercase text-sm mb-3"
+          >
+            SERVICE
+          </h4>
+
+          <h2
+            class="font-abel font-normal text-[52px] leading-[28.5px] tracking-normal text-text-color text-center"
+          >
+            Our Vision & Our Goal
+          </h2>
+        </div>
+        <div class="flex flex-wrap justify-center gap-8">
+          <div
+            class="w-[352px] h-[508px] bg-white-50 rounded-[28px] p-8 shadow-2xl flex flex-col items-center text-center justify-center hover:-translate-y-2 transition-transform duration-300"
+          >
+            <div class="mb-6">
+              <svg
+                class="w-16 h-16 text-black fill-current"
+                viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M5 3C3.89543 3 3 3.89543 3 5V19C3 20.1046 3.89543 21 5 21H19C20.1046 21 21 20.1046 21 19V5C21 3.89543 20.1046 3 19 3H5ZM16.2929 8.29289C16.6834 7.90237 17.3166 7.90237 17.7071 8.29289C18.0976 8.68342 18.0976 9.31658 17.7071 9.70711L13.7071 13.7071C13.3166 14.0976 12.6834 14.0976 12.2929 13.7071L10 11.4142L7.70711 13.7071C7.31658 14.0976 6.68342 14.0976 6.29289 13.7071C5.90237 13.3166 5.90237 12.6834 6.29289 12.2929L9.29289 9.29289C9.68342 8.90237 10.3166 8.90237 10.7071 9.29289L13 11.5858L16.2929 8.29289Z"
+                />
+                <circle cx="19" cy="5" r="2.5" class="text-black" />
+              </svg>
+            </div>
+
+            <h3 class="text-[28px] text-slate-800 font-normal mb-4">
+              Graphic Design
+            </h3>
+
+            <p class="text-gray-500 leading-relaxed mb-10 text-[15px] px-2">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque
+              dui mi, bibendum eu erat id, ultricies semper metus. Nunc dapibus
+              laoreet dolor nec imperdiet.
+            </p>
+
+            <button
+              class="bg-primary text-white px-16 py-3 rounded-lg text-start font-medium transition-colors shadow-md mt-auto"
+            >
+              Learn
+            </button>
+          </div>
+
+          <div
+            class="w-[352px] h-[508px] bg-white-50 rounded-[28px] p-8 shadow-2xl flex flex-col items-center text-center justify-center hover:-translate-y-2 transition-transform duration-300"
+          >
+            <div class="mb-6">
+              <svg
+                class="w-16 h-16 text-black fill-current"
+                viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M4 6C2.89543 6 2 6.89543 2 8V16C2 17.1046 2.89543 18 4 18H14C15.1046 18 16 17.1046 16 16V8C16 6.89543 15.1046 6 14 6H4Z"
+                />
+                <path d="M18 9.5V14.5L22 16.5V7.5L18 9.5Z" />
+              </svg>
+            </div>
+
+            <h3 class="text-[28px] text-slate-800 font-normal mb-4">
+              Video Editing
+            </h3>
+
+            <p class="text-gray-500 leading-relaxed mb-10 text-[15px] px-2">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque
+              dui mi, bibendum eu erat id, ultricies semper metus. Nunc dapibus
+              laoreet dolor nec imperdiet.
+            </p>
+
+            <button
+              class="bg-primary text-white px-16 py-3 rounded-lg text-start font-medium transition-colors shadow-md mt-auto"
+            >
+              Learn
+            </button>
+          </div>
+
+          <div
+            class="w-[352px] h-[508px] bg-white-50 rounded-[28px] p-8 shadow-2xl flex flex-col items-center text-center justify-center hover:-translate-y-2 transition-transform duration-300"
+          >
+            <div class="mb-6">
+              <svg
+                class="w-16 h-16 text-black fill-current"
+                viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M5 3C3.89543 3 3 3.89543 3 5V19C3 20.1046 3.89543 21 5 21H19C20.1046 21 21 20.1046 21 19V5C21 3.89543 20.1046 3 19 3H5ZM8 17H6V11H8V17ZM13 17H11V7H13V17ZM18 17H16V13H18V17Z"
+                />
+              </svg>
+            </div>
+
+            <h3 class="text-[28px] text-slate-800 font-normal mb-4">
+              Digital Marketing
+            </h3>
+
+            <p class="text-gray-500 leading-relaxed mb-10 text-[15px] px-2">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque
+              dui mi, bibendum eu erat id, ultricies semper metus. Nunc dapibus
+              laoreet dolor nec imperdiet.
+            </p>
+
+            <button
+              class="bg-primary text-white px-16 py-3 rounded-lg text-start font-medium transition-colors shadow-md mt-auto"
+            >
+              Learn
+            </button>
+          </div>
+        </div>
+      </section>
+      <section class="max-w-7xl mx-auto px-6 py-20">
+        <div
+          class="flex flex-col md:flex-row items-center justify-between gap-12 lg:gap-20"
+        >
+          <div class="md:w-5/12 space-y-8">
+            <h2
+              class="font-poppins text-4xl md:text-[42px] font-bold leading-tight text-[#1E0E62]"
+            >
+              Many Blocks and
+              <br />
+              Components
+            </h2>
+
+            <p
+              class="text-[#151439] opacity-60 text-lg leading-relaxed font-normal"
+            >
+              Startup Framework contains components and complex blocks which can
+              easily be integrated into almost any design.
+            </p>
+
+            <div class="pt-2">
+              <button
+                class="bg-white text-[#1E0E62] px-10 py-3 rounded-full border-2 border-[#EBEAED] font-medium text-lg hover:border-[#1E0E62] transition-colors duration-300 cursor-pointer"
+              >
+                Explore
+              </button>
+            </div>
+          </div>
+          <div class="md:w-6/12 w-full relative">
+            <div
+              class="absolute top-1/2 left-1/2 rounded-full mix-blend-multiply opacity-90 z-20 pointer-events-none"
+            ></div>
+
+            <div class="relative overflow-hidden rounded-[30px] shadow-xl">
+              <img
+                src="../assets/Video Player.png"
+                class="w-full h-auto object-cover"
+                alt="Hero Image"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="max-w-5xl mx-auto px-6 py-20">
+        <div class="text-center mb-6">
+          <h4
+            class="text-[#8A898E] font-abel tracking-widest uppercase text-sm mb-3"
+          >
+            TESTMONIALS
+          </h4>
+
+          <h2
+            class="font-abel font-normal text-[52px] leading-[28.5px] tracking-normal text-text-color text-center"
+          >
+            What Clients say about us
+          </h2>
+          <div
+            class="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-20 lg:gap-x-24 my-20"
+          >
+            <div class="flex items-start gap-6">
+              <img
+                src="../assets/cff8bdd896f5730df623c29a513f900e76096e77.jpg"
+                alt="Rayhan Curran"
+                class="w-[70px] h-[70px] rounded-2xl object-cover shrink-0"
+              />
+              <div>
+                <p class="text-[#0B1B35] text-lg leading-7 mb-4 text-start">
+                  Get a fully retina ready site when you build with Startup
+                  Framework. Websites look sharper and more gorgeous on devices
+                  with retina display support
+                </p>
+                <p
+                  class="text-gray-400 text-xs font-semibold tracking-[0.2em] uppercase text-start"
+                >
+                  Rayhan Curran
+                </p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-6">
+              <img
+                src="../assets/7f1cd52c3abc0c088574114b6e075e47d3f56e2d.jpg"
+                alt="Kayley Frame"
+                class="w-[70px] h-[70px] rounded-2xl object-cover shrink-0"
+              />
+              <div>
+                <p class="text-[#0B1B35] text-lg text-start leading-7 mb-4">
+                  As a business targeting high net worth individuals, we were
+                  looking for a slick, cool and mini-malistic design for our
+                  website
+                </p>
+                <p
+                  class="text-gray-400 text-xs font-bold tracking-[0.2em] uppercase text-start"
+                >
+                  Kayley Frame
+                </p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-6">
+              <img
+                src="../assets/7564560072a370fe89de05f070dc21b436a016f9.jpg"
+                alt="Gene Whitfield"
+                class="w-[70px] h-[70px] rounded-2xl object-cover shrink-0"
+              />
+              <div>
+                <p class="text-[#0B1B35] text-lg text-start leading-7 mb-4">
+                  The most important part of the Startup Framework is the
+                  samples
+                </p>
+                <p
+                  class="text-gray-400 text-start text-xs font-bold tracking-[0.2em] uppercase"
+                >
+                  Gene Whitfield
+                </p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-6">
+              <img
+                src="../assets/52f48851823c044130bb9c6a45382f0ac4b4cc12.jpg"
+                alt="Allan Kim"
+                class="w-[70px] h-[70px] rounded-2xl object-cover shrink-0"
+              />
+              <div>
+                <p class="text-[#0B1B35] text-lg text-start leading-7 mb-4">
+                  I’ve built my website with Startup just in one day, and it was
+                  ready-to-go.
+                </p>
+                <p
+                  class="text-gray-400 text-start text-xs font-bold tracking-[0.2em] uppercase font-poppins"
+                >
+                  Allan Kim
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="max-w-7xl mx-auto px-6 py-20">
+        <div class="text-center mb-6">
+          <h4
+            class="text-[#8A898E] font-abel tracking-widest uppercase text-sm mb-3"
+          >
+            OUR TEAM
+          </h4>
+
+          <h2
+            class="font-abel font-normal text-[52px] leading-[28.5px] tracking-normal text-text-color text-center"
+          >
+            Meet The Team
+          </h2>
+        </div>
+        <div class="flex flex-wrap justify-center gap-8 py-10">
+          <div
+            class="w-[370px] h-[370px] bg-white flex flex-col items-center text-center border border-[#EBEAED] rounded-lg"
+          >
+            <div class="flex-1 flex flex-col items-center justify-center">
+              <div class="mb-6">
+                <img
+                  src="../assets/463b481d2167b24fb85378adbb0279336c42be9b.jpg"
+                  class="w-[120px] h-[120px] rounded-full object-cover"
+                  alt=""
+                />
+              </div>
+
+              <h3 class="text-[28px] text-slate-800 font-normal mb-2">
+                Vanessa Laird
+              </h3>
+
+              <p
+                class="text-gray-500 text-[15px] uppercase tracking-wider mb-6 pt-6"
+              >
+                UI Designer
+              </p>
+            </div>
+            <div class="w-full grid grid-cols-3 border-t border-[#EBEAED]">
+              <div class="py-6 border-r border-[#EBEAED]"></div>
+              <div class="py-6 border-r border-[#EBEAED]"></div>
+              <div class="py-6"></div>
+            </div>
+          </div>
+
+          <div
+            class="w-[370px] h-[370px] bg-white flex flex-col items-center text-center border border-[#EBEAED] rounded-lg"
+          >
+            <div class="flex-1 flex flex-col items-center justify-center">
+              <div class="mb-6">
+                <img
+                  src="../assets/0c150f5f8c4400731d5f10c8f33bad95dfde82f5.jpg"
+                  class="w-[120px] h-[120px] rounded-full object-cover"
+                  alt=""
+                />
+              </div>
+
+              <h3 class="text-[28px] text-slate-800 font-normal mb-2">
+                Mason Campbell
+              </h3>
+
+              <p
+                class="text-gray-500 text-[15px] uppercase tracking-wider mb-6 pt-6"
+              >
+                UI Designer
+              </p>
+            </div>
+            <div class="w-full grid grid-cols-3 border-t border-[#EBEAED]">
+              <div class="py-6 border-r border-[#EBEAED]"></div>
+              <div class="py-6 border-r border-[#EBEAED]"></div>
+              <div class="py-6"></div>
+            </div>
+          </div>
+
+          <div
+            class="w-[370px] h-[370px] bg-white flex flex-col items-center text-center border border-[#EBEAED] rounded-lg"
+          >
+            <div class="flex-1 flex flex-col items-center justify-center">
+              <div class="mb-6">
+                <img
+                  src="../assets/61ef7497ad7bbf2ce7207fd168c7bff32068ae22.jpg"
+                  class="w-[120px] h-[120px] rounded-full object-cover"
+                  alt=""
+                />
+              </div>
+
+              <h3 class="text-[28px] text-slate-800 font-normal mb-2">
+                Irea Evans
+              </h3>
+
+              <p
+                class="text-gray-500 text-[15px] uppercase tracking-wider mb-6 pt-6"
+              >
+                Client Manager
+              </p>
+            </div>
+            <div class="w-full grid grid-cols-3 border-t border-[#EBEAED]">
+              <div class="py-6 border-r border-[#EBEAED]"></div>
+              <div class="py-6 border-r border-[#EBEAED]"></div>
+              <div class="py-6"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="max-w-7xl mx-auto px-6 py-20 font-sans">
+        <div class="text-center mb-16">
+          <h4 class="text-[#8A898E] font-abel tracking-[0.3em] uppercase text-sm mb-4">
+            OUR TEAM
+          </h4>
+          <h2 class="font-abel text-[#001C3D] text-5xl md:text-[56px] leading-tight">
+            Subscribe Our Newsletter
+          </h2>
+        </div>
+      
+        <div class="flex flex-col md:flex-row items-center justify-center gap-16">
+          <div class="w-full md:w-1/2 flex justify-center items-center">
+            <img 
+              src="../assets/Frame.png" 
+              class="w-[320px] h-auto drop-shadow-2xl" 
+              alt="Newsletter Icon"
+            >
+          </div>
+      
+          <div class="w-full md:w-1/2 max-w-7xl">
+            <p class="text-[#0B1B35] text-md leading-relaxed mb-10 opacity-80 line-clamp-2">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam
+            </p>
+            
+            <div class="space-y-6">
+              <div class="relative">
+                <input 
+                  type="email" 
+                  placeholder="Your E-mail here..." 
+                  class="w-full py-5 px-8 rounded-full border border-gray-100 bg-white text-gray-700 focus:outline-none shadow-lg placeholder:text-gray-800 text-lg"
+                >
+              </div>
+      
+              <button class="w-full bg-primary text-white font-normal py-2 rounded-xl shadow-lg transition-all duration-300 text-lg">
+                Subscribe Our Newsletter
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <footer class="max-w-7xl mx-auto px-6 py-20">
+        <div class="flex flex-col md:flex-row items-center justify-between gap-12 lg:gap-20">
+          <img src="../assets/logo.png.png" class="w-[111px] h-[23px]" alt="logo" />
+          <div class="text-[#1E0E62] text-sm">
+            © 2020 Epixelab. All rights reserved.
+        </div>
+        <nav class="flex flex-wrap justify-center gap-x-8 gap-y-2 text-[#1E0E62] font-medium text-sm">
+          <a href="#" class="transition-colors">Portfolio</a>
+          <a href="#" class="transition-colors">How it Works</a>
+          <a href="#" class="transition-colors">Pricing</a>
+          <a href="#" class="transition-colors">About</a>
+          <a href="#" class="transition-colors">Login</a>
+      </nav>
+
+      <div class="border-t border-[#EBEAED]">
+
+      </div>
+        </div>
+        <div class="">
+          <p class="text-[#15143966] text-sm leading-relaxed max-w-3xl opacity-60 mt-12">
+              Startup Framework contains components and complex blocks which can easily be integrated into almost any design.
+          </p>
+      </div>
+      </footer>
+    </main>
+  </body>
+</html>
+<script>
+  const btn = document.getElementById('mobile-menu-button');
+  const menu = document.getElementById('mobile-menu');
+
+  btn.addEventListener('click', () => {
+    menu.classList.toggle('hidden');
+  });
+</script>
